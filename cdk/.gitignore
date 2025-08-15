@@ -1,0 +1,9 @@
+*.js
+!jest.config.js
+!env-to-sam.js
+*.d.ts
+node_modules
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
